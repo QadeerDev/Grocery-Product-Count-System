@@ -2,7 +2,6 @@
 
 **YOLOv8m trained on 14,000+ grocery images | mAP@50 > 0.85 | Real-time item counting HUD**
 
-Part of my [30-Day Computer Vision Portfolio](https://github.com/QadeerDev) series — one real project every day.
 
 ---
 
@@ -13,8 +12,6 @@ Takes any grocery store video and outputs:
 - Per-class item count in a live HUD panel
 - Running total of all items on screen
 - Progress bar and FPS counter
-
-![Demo](assets/demo.gif)
 
 ---
 
@@ -34,12 +31,12 @@ Takes any grocery store video and outputs:
 ## Project Structure
 
 ```
-day5-grocery-detection/
-├── inference.py          # run detection on any video
-├── best.pt               # trained weights (download below)
-├── data.yaml             # class definitions
-├── assets/
-│   └── demo.gif
+Grocer-Product-Count-System/
+input/
+├── main.py          # run detection on any video
+├── best.pt               # trained weights (you need to get yours buy training) 
+├── nootbooks/
+│   └── grocery-count-system.ipynb     #main notebook for data downloading and model training
 └── README.md
 ```
 
@@ -48,22 +45,20 @@ day5-grocery-detection/
 ## Setup
 
 ```bash
-git clone https://github.com/QadeerDev/day5-grocery-detection
-cd day5-grocery-detection
+git clone https://github.com/QadeerDev/Grocery-Product-Count-System.git
+cd Grocery-Product-Count-System
 pip install ultralytics opencv-python torch pyyaml
 ```
-
-Download trained weights from [Releases](https://github.com/QadeerDev/day5-grocery-detection/releases) and place `best.pt` in the root folder.
 
 ---
 
 ## Run Inference
 
 ```bash
-python inference.py
+python main.py
 ```
 
-Edit the config block at the top of `inference.py`:
+Edit the config block at the top of `main.py`:
 
 ```python
 WEIGHTS_PATH = "best.pt"
@@ -124,20 +119,9 @@ Key decisions:
 
 ---
 
-## Part of a Larger Series
-
-| Day | Project | Link |
-|-----|---------|------|
-| 1 | Fire & Smoke Detection (YOLO11m) | [Repo](#) |
-| 2 | Cardiometabolic Health Dashboard (Power BI) | [Repo](#) |
-| 3 | Face Mask Detection (MobileNetV2) | [Repo](#) |
-| 4 | ConstructionGuard-AI Helmet Detection | [Repo](#) |
-| **5** | **Grocery Item Detection + Count Overlay** | **You are here** |
-
 ---
 
 ## Connect
 
-- LinkedIn: [Muhammad Qadeer](https://linkedin.com/in/your-profile)
 - GitHub: [@QadeerDev](https://github.com/QadeerDev)
-- Fiverr: [Computer Vision Services](#)
+
